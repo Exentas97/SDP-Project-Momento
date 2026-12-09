@@ -5,6 +5,8 @@ A Python desktop app for keeping memories, built with **CustomTkinter** (GUI),
 
 > This is a progress version (about 40% of the project). See
 > [Done so far](#done-so-far) and [Planned next](#planned-next).
+>
+> How the code works: [Code guide](docs/CODE_GUIDE.md).
 
 ---
 
@@ -210,6 +212,7 @@ momento/
   views/                 Login, Register, Home, New memory, Memory detail
   widgets/               Sidebar, MemoryRow, MoodChip, FormField, buttons
 tests/                   unittest tests
+docs/CODE_GUIDE.md       how the code works
 ```
 
 ## OOP so far
